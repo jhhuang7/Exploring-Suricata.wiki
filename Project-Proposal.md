@@ -1,1 +1,1 @@
-[Progress Report](https://docs.google.com/document/d/1AOYleJ8topweOKk-CPtMblhdzvkj0kwusc2nxu07WNA/edit?usp=sharing)
+[Progress Report](https://github.com/jhhuang7/Exploring-Suricata/blob/master/documentation/Progress-Report.pdf)
